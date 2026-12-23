@@ -13,27 +13,36 @@
 </head>
 <body>
 <h1>Stepyssey · Privacy Policy</h1>
-<p class="muted">Last updated: 22 December 2026 · <a href="#pt">Português abaixo</a></p>
+<p class="muted">Last updated: 23 December 2026 · <a href="#pt">Português abaixo</a></p>
 
 <p>Stepyssey is a walking game: your real steps move a traveller across a world map. It is made by an independent developer (D3m0iG, Portugal). This policy explains what the Android app reads, what it stores and who receives it.</p>
 
-<h2>1. Step data from Health Connect</h2>
+<h2>1. Step data</h2>
 <ul>
-  <li>With your permission, the app reads <b>only your step count</b> from Health Connect (permission <code>READ_STEPS</code>). It reads daily totals; it does not read heart rate, exercise, location, weight or any other health data.</li>
+  <li>With your permission, the app reads <b>only your step count</b>, from the phone's step sensor (permission <code>ACTIVITY_RECOGNITION</code>) and from Health Connect (permission <code>READ_STEPS</code>, daily totals). It does not read heart rate, exercise, location, weight or any other health data.</li>
   <li>Steps are used <b>only</b> to play the game: to move your traveller, to give in-game coins and experience, and for in-game missions and statistics.</li>
   <li>Step data is never sold, never shared with advertisers or data brokers, never used for advertising or credit/insurance decisions, and never used to train AI models.</li>
-  <li>You can revoke the permission at any time in Health Connect. The game keeps working, but your real steps stop counting.</li>
+  <li>Both permissions are optional. You can revoke them at any time in the Android settings and in Health Connect. The game keeps working, but your real steps stop counting.</li>
 </ul>
 <p>The use of information received from Health Connect follows the <a href="https://support.google.com/googleplay/android-developer/answer/12991134">Health Connect Permissions policy</a>, including its Limited Use requirements.</p>
 
 <h2>2. Your game progress</h2>
 <ul>
   <li>Your progress (trips, places discovered, coins, collections and the step totals the game has counted) is saved <b>on your device</b>.</li>
-  <li>A copy is backed up to <b>Google Firebase</b> (Cloud Firestore, servers in the European Union) so it can be restored. The app signs in with an <b>anonymous Firebase account</b>: no name, email or phone number is asked for. Firebase receives your device's IP address and an anonymous identifier, as any online service does.</li>
-  <li>The backup is used only to keep and restore your game. Nobody else can read it.</li>
+  <li>A copy is backed up to <b>Google Firebase</b> (Cloud Firestore, servers in the European Union) so it can be restored. By default the app signs in with an <b>anonymous Firebase account</b>, identified only by a random user ID. Firebase also receives your device's IP address, as any online service does.</li>
+  <li><b>Signing in with Google is optional.</b> If you do it, Firebase stores the name, email address and profile picture link of your Google account, only to recognise you and restore your game on another phone.</li>
+  <li>The backup is used only to keep and restore your game. Other players cannot read it.</li>
 </ul>
 
-<h2>3. Online services the game uses</h2>
+<h2>3. Ads and purchases</h2>
+<ul>
+  <li>Some in-game rewards can be earned by watching an ad. Ads are shown <b>only when you tap to watch one</b>. They are provided by <b>Google AdMob</b>, which collects and shares your device's advertising ID, IP address (from which an approximate location can be estimated), interactions with the app and the ads, and diagnostic information, for advertising, analytics and fraud prevention. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses this information</a>.</li>
+  <li>Where the law requires it, the app asks for your consent before the first ad. You can reset or delete the advertising ID in the Android settings.</li>
+  <li>Your steps, name, email and game backup are <b>never</b> sent to the ad service.</li>
+  <li>Purchases are optional and are processed by <b>Google Play</b>. The app never sees your card or payment details; it only receives confirmation of what was bought, so it can unlock it.</li>
+</ul>
+
+<h2>4. Online services the game uses</h2>
 <p>To show the map and content, the app downloads data from these services, which receive your IP address and the requested map area or place, like any website you visit:</p>
 <ul>
   <li><a href="https://openfreemap.org">OpenFreeMap</a> (map tiles, OpenStreetMap data);</li>
@@ -41,59 +50,74 @@
   <li><a href="https://commons.wikimedia.org">Wikimedia Commons</a> and Wikipedia (postcard photos and place information);</li>
   <li>Google Fonts (text fonts).</li>
 </ul>
-<p>The app does <b>not</b> use GPS or your location, does not access contacts, photos or files, and currently shows no advertising. If ads or in-app purchases are added, this policy will be updated before they are switched on.</p>
+<p>The app does <b>not</b> use GPS and does not access contacts, photos or files.</p>
 
-<h2>4. Keeping and deleting data</h2>
+<h2 id="delete">5. Keeping data and deleting your account</h2>
+<p><b>To delete your Stepyssey account and its data</b>, open the app and go to <b>Settings &gt; Delete account</b>: the account, the cloud backup and the progress on that device are deleted straight away. If you no longer have the app, send an email to <a href="mailto:luis.baf0z@gmail.com?subject=Delete%20my%20Stepyssey%20account">luis.baf0z@gmail.com</a> with the subject "Delete my Stepyssey account". If you signed in with Google, write from that same address.</p>
 <ul>
+  <li><b>Deleted (straight away in the app, within 30 days by email):</b> your Firebase account (user ID and, if you signed in with Google, name, email and picture link) and the cloud backup of your game, including the step totals.</li>
+  <li><b>Not held by us, so not deleted by us:</b> purchase records kept by Google Play and advertising data kept by Google, which follow Google's own policies.</li>
+  <li>The cloud backup is kept until you delete your account or ask for its deletion.</li>
   <li><b>Restart</b> in the game settings deletes your progress on the device and replaces the cloud backup with a new empty game.</li>
   <li>Uninstalling the app deletes the data stored on the device.</li>
-  <li>To delete the cloud backup and the anonymous account completely, email the address below; it is done within 30 days.</li>
 </ul>
 
-<h2>5. Children</h2>
+<h2>6. Children</h2>
 <p>Stepyssey is not directed at children under 13 and does not knowingly collect their data.</p>
 
-<h2>6. Contact</h2>
+<h2>7. Contact</h2>
 <p>Questions or requests: <a href="mailto:luis.baf0z@gmail.com">luis.baf0z@gmail.com</a>. Changes to this policy are published on this page with a new date.</p>
 
 <hr>
 
 <h1 id="pt">Stepyssey · Política de privacidade</h1>
-<p class="muted">Última atualização: 22 de dezembro de 2026</p>
+<p class="muted">Última atualização: 23 de dezembro de 2026</p>
 
 <p>Stepyssey é um jogo de caminhada: os teus passos reais fazem um viajante avançar num mapa do mundo. É feito por um programador independente (D3m0iG, Portugal). Esta política explica o que a app Android lê, o que guarda e quem recebe esses dados.</p>
 
-<h2>1. Passos do Health Connect</h2>
+<h2>1. Passos</h2>
 <ul>
-  <li>Com a tua autorização, a app lê <b>apenas o número de passos</b> do Health Connect (permissão <code>READ_STEPS</code>), em totais diários. Não lê ritmo cardíaco, exercício, localização, peso nem outros dados de saúde.</li>
+  <li>Com a tua autorização, a app lê <b>apenas o número de passos</b>, do sensor de passos do telemóvel (permissão <code>ACTIVITY_RECOGNITION</code>) e do Health Connect (permissão <code>READ_STEPS</code>, totais diários). Não lê ritmo cardíaco, exercício, localização, peso nem outros dados de saúde.</li>
   <li>Os passos servem <b>só</b> para jogar: fazer andar o viajante, dar moedas e experiência no jogo, missões e estatísticas.</li>
   <li>Os passos nunca são vendidos nem partilhados com anunciantes ou intermediários de dados, nunca são usados para publicidade nem decisões de crédito ou seguros, e nunca servem para treinar modelos de IA.</li>
-  <li>Podes retirar a permissão quando quiseres no Health Connect. O jogo continua a funcionar, mas os passos reais deixam de contar.</li>
+  <li>As duas permissões são opcionais. Podes retirá-las quando quiseres nas definições do Android e no Health Connect. O jogo continua a funcionar, mas os passos reais deixam de contar.</li>
 </ul>
 <p>O uso da informação recebida do Health Connect cumpre a <a href="https://support.google.com/googleplay/android-developer/answer/12991134">política de permissões do Health Connect</a>, incluindo os requisitos de uso limitado.</p>
 
 <h2>2. O teu progresso no jogo</h2>
 <ul>
   <li>O progresso (viagens, locais descobertos, moedas, coleções e os totais de passos que o jogo contou) fica guardado <b>no teu aparelho</b>.</li>
-  <li>Uma cópia é guardada no <b>Google Firebase</b> (Cloud Firestore, servidores na União Europeia) para poder ser recuperada. A app entra com uma <b>conta anónima do Firebase</b>: não pede nome, email nem telefone. O Firebase recebe o endereço IP do aparelho e um identificador anónimo, como qualquer serviço online.</li>
-  <li>A cópia serve só para guardar e recuperar o teu jogo. Mais ninguém a pode ler.</li>
+  <li>Uma cópia é guardada no <b>Google Firebase</b> (Cloud Firestore, servidores na União Europeia) para poder ser recuperada. Por defeito, a app entra com uma <b>conta anónima do Firebase</b>, identificada só por um código aleatório. O Firebase recebe também o endereço IP do aparelho, como qualquer serviço online.</li>
+  <li><b>Entrar com a conta Google é opcional.</b> Se o fizeres, o Firebase guarda o nome, o email e a ligação para a fotografia de perfil da tua conta Google, só para te reconhecer e recuperar o jogo noutro telemóvel.</li>
+  <li>A cópia serve só para guardar e recuperar o teu jogo. Os outros jogadores não a podem ler.</li>
 </ul>
 
-<h2>3. Serviços online usados pelo jogo</h2>
-<p>Para mostrar o mapa e os conteúdos, a app descarrega dados destes serviços, que recebem o teu endereço IP e a zona do mapa ou o local pedido, como qualquer site que visites: <a href="https://openfreemap.org">OpenFreeMap</a> (mapa, dados OpenStreetMap); o <a href="https://valhalla1.openstreetmap.de">servidor de percursos Valhalla (FOSSGIS)</a>, que recebe o início e o fim da viagem que escolhes no jogo (não a tua localização real); <a href="https://commons.wikimedia.org">Wikimedia Commons</a> e Wikipédia (fotografias dos postais e informação dos locais); Google Fonts (tipos de letra).</p>
-<p>A app <b>não</b> usa GPS nem a tua localização, não acede a contactos, fotografias ou ficheiros e, de momento, não mostra publicidade. Se forem acrescentados anúncios ou compras na app, esta política será atualizada antes de serem ativados.</p>
-
-<h2>4. Conservar e apagar dados</h2>
+<h2>3. Anúncios e compras</h2>
 <ul>
+  <li>Algumas recompensas do jogo podem ser ganhas ao ver um anúncio. Os anúncios só aparecem <b>quando tocas para ver um</b>. São fornecidos pelo <b>Google AdMob</b>, que recolhe e partilha o ID de publicidade do aparelho, o endereço IP (que permite estimar uma localização aproximada), as interações com a app e com os anúncios e informação de diagnóstico, para publicidade, análise e prevenção de fraude. Vê <a href="https://policies.google.com/technologies/partner-sites?hl=pt-PT">como a Google usa esta informação</a>.</li>
+  <li>Onde a lei o exige, a app pede o teu consentimento antes do primeiro anúncio. Podes repor ou apagar o ID de publicidade nas definições do Android.</li>
+  <li>Os teus passos, nome, email e cópia do jogo <b>nunca</b> são enviados para o serviço de anúncios.</li>
+  <li>As compras são opcionais e tratadas pelo <b>Google Play</b>. A app nunca vê o cartão nem os dados de pagamento; só recebe a confirmação do que foi comprado, para o desbloquear.</li>
+</ul>
+
+<h2>4. Serviços online usados pelo jogo</h2>
+<p>Para mostrar o mapa e os conteúdos, a app descarrega dados destes serviços, que recebem o teu endereço IP e a zona do mapa ou o local pedido, como qualquer site que visites: <a href="https://openfreemap.org">OpenFreeMap</a> (mapa, dados OpenStreetMap); o <a href="https://valhalla1.openstreetmap.de">servidor de percursos Valhalla (FOSSGIS)</a>, que recebe o início e o fim da viagem que escolhes no jogo (não a tua localização real); <a href="https://commons.wikimedia.org">Wikimedia Commons</a> e Wikipédia (fotografias dos postais e informação dos locais); Google Fonts (tipos de letra).</p>
+<p>A app <b>não</b> usa GPS e não acede a contactos, fotografias ou ficheiros.</p>
+
+<h2 id="apagar">5. Conservar dados e apagar a conta</h2>
+<p><b>Para apagar a tua conta do Stepyssey e os respetivos dados</b>, abre a app e vai a <b>Definições &gt; Apagar conta</b>: a conta, a cópia na nuvem e o progresso nesse aparelho são apagados de imediato. Se já não tens a app, envia um email para <a href="mailto:luis.baf0z@gmail.com?subject=Apagar%20a%20minha%20conta%20Stepyssey">luis.baf0z@gmail.com</a> com o assunto «Apagar a minha conta Stepyssey». Se entraste com a Google, escreve a partir desse mesmo endereço.</p>
+<ul>
+  <li><b>É apagado (de imediato na app, no prazo de 30 dias por email):</b> a tua conta do Firebase (código de utilizador e, se entraste com a Google, nome, email e ligação da fotografia) e a cópia do jogo na nuvem, incluindo os totais de passos.</li>
+  <li><b>Não está connosco, por isso não é apagado por nós:</b> os registos de compras do Google Play e os dados de publicidade da Google, que seguem as políticas da Google.</li>
+  <li>A cópia na nuvem é guardada até apagares a conta ou pedires que seja apagada.</li>
   <li><b>Recomeçar</b>, nas definições do jogo, apaga o progresso no aparelho e substitui a cópia na nuvem por um jogo novo vazio.</li>
   <li>Desinstalar a app apaga os dados guardados no aparelho.</li>
-  <li>Para apagar por completo a cópia na nuvem e a conta anónima, envia um email para o endereço abaixo; é feito no prazo de 30 dias.</li>
 </ul>
 
-<h2>5. Crianças</h2>
+<h2>6. Crianças</h2>
 <p>O Stepyssey não se destina a crianças com menos de 13 anos e não recolhe intencionalmente dados delas.</p>
 
-<h2>6. Contacto</h2>
+<h2>7. Contacto</h2>
 <p>Dúvidas ou pedidos: <a href="mailto:luis.baf0z@gmail.com">luis.baf0z@gmail.com</a>. As alterações a esta política são publicadas nesta página com nova data.</p>
 </body>
 </html>
